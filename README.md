@@ -124,10 +124,10 @@ This codebase builds upon [DUSt3R](https://github.com/naver/dust3r), [CroCo](htt
 If you find this code useful in your research, please consider citing:
 
 ```bibtex
-@inproceedings{gaubil2026understanding,
-  title={{Understanding Multi-View Transformers}},
-  author={Gaubil, Julien and Star{\'y}, Michal and Martinez, Louis and Geiger, Andreas and Ovsjanikov, Maks and Tewari, Ayush and Sitzmann, Vincent},
-  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
-  year={2026}
+@inproceedings{gaubil2026mvt,
+  title = {{Understanding Multi-View Transformers}},
+  author = {Gaubil, Julien and Star{\'y}, Michal and Martinez, Louis and Geiger, Andreas and Ovsjanikov, Maks and Tewari, Ayush and Sitzmann, Vincent},
+  year = {2026},
+  booktitle = {NeurIPS},
 }
 ```
