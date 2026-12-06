@@ -9,3 +9,7 @@ wandb==0.23.1
 
 # VGGT training losses.
 iopath
+
+# Backbone dependencies.
+-r thirdp/dust3r/requirements.txt
+-r thirdp/vggt/requirements.txt
